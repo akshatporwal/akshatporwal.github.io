@@ -10,7 +10,7 @@ A single static page with inline CSS and JavaScript. There is no build step.
 | --- | --- |
 | `index.html` | The whole site |
 | `assets/images/` | Profile photo and writing covers |
-| `uploads/` | CV, expected at `uploads/Akshat_Porwal.pdf` (not added yet) |
+| `uploads/` | CV, at `uploads/Akshat_Porwal.pdf` |
 | `retired/` | Earlier versions of the site, kept locally and ignored by git |
 
 ## Preview
