@@ -9,7 +9,9 @@ A single static page with inline CSS and JavaScript. There is no build step.
 | Path | What it holds |
 | --- | --- |
 | `index.html` | The whole site |
-| `assets/images/` | Profile photo and writing covers |
+| `assets/images/` | Profile photo, writing covers and the link preview card |
+| `robots.txt`, `sitemap.xml` | Search engine hints |
+| `favicon.ico`, `favicon.png` | Browser and search result icon |
 | `uploads/` | CV, at `uploads/Akshat_Porwal.pdf` |
 | `retired/` | Earlier versions of the site, kept locally and ignored by git |
 
